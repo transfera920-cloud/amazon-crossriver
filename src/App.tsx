@@ -12,6 +12,7 @@ import { RiverScoutingSandboxModal } from './components/RiverScoutingSandboxModa
 import { WhistleSignalsModal } from './components/WhistleSignalsModal';
 import { FieldGuidePrintModal } from './components/FieldGuidePrintModal';
 import { Footer } from './components/Footer';
+import {SummaryField,FaqAuthor} from './components/UpgradeSections';
 
 export const App: React.FC = () => {
   const [currentChapterId, setCurrentChapterId] = useState<number>(CHAPTERS_DATA[0].id);
@@ -112,7 +113,7 @@ export const App: React.FC = () => {
         searchQuery={searchQuery}
         onSearchChange={setSearchQuery}
         totalChapters={CHAPTERS_DATA.length}
-      />
+      /><SummaryField />
 
       {/* Main Container */}
       <div className="flex-1 max-w-7xl w-full mx-auto flex flex-col lg:flex-row">
@@ -166,7 +167,7 @@ export const App: React.FC = () => {
       </div>
 
       {/* Footer */}
-      <Footer />
+      <FaqAuthor /><Footer />
 
       {/* Modals */}
       <DiagramGalleryModal
